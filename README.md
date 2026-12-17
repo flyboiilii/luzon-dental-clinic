@@ -18,6 +18,9 @@ Every page carries `noindex, nofollow, nocache` and a visible bilingual line say
 | Treatments | The twelve treatments on the page were carried over from the earlier build of this page, which recorded them as the clinic's own published list. They were not re-verified against a live clinic page in this pass. | As recorded |
 | Photographs | Listing photographs only | The hero photograph and the three room photographs are the clinic's own photographs from its public Google listing, captioned on the page as exactly that. |
 | Review quote | One review, Arabic as written plus our English translation | Amane Khattab, 5 stars, 3 weeks before 17 December 2026, about root canal treatment, a crown and an extraction. Arabic as written on the listing, with our English translation labelled as ours. |
+| Review topics | Dr. Rawan 11, Dr. Ramzi 10, clinic cleanliness 11, reception team 7 | The grouped topics on the clinic's Google reviews panel, read in the English listing on 17 December 2026. Only the topics shown on the panel are used; the labels are the listing's own. |
+| Owner posts | None on the listing | The listing's place panel carries no owner posts, updates or offers section (checked 17 December 2026). |
+| Arabic numerals | Arabic-Indic throughout, unbreakable | Every Arabic-Indic numeral run is wrapped in a span with class nw at render, and a build gate fails if any bare run survives in the body. Phone numbers, plus codes and unit numbers stay in Latin digits. |
 
 ## Deliberately left out
 
