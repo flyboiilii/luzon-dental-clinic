@@ -11,3 +11,5 @@
 html[dir=rtl]{--ff-arabic:"IBM Plex Sans Arabic",system-ui,sans-serif;--ff-body:"IBM Plex Sans Arabic",system-ui,sans-serif;--ff-display:"Amiri","IBM Plex Sans Arabic",serif;--ff-display-italic:"Amiri","IBM Plex Sans Arabic",serif}
 html[dir=rtl] body,html[dir=rtl] p,html[dir=rtl] li,html[dir=rtl] .eyebrow,html[dir=rtl] .btn,html[dir=rtl] .pill,html[dir=rtl] .caption,html[dir=rtl] .hours-time,html[dir=rtl] .hero-stats dt,html[dir=rtl] .hero-stats dd{letter-spacing:0}
 @media (max-width:480px){.hero-stats dd{font-size:.8rem;line-height:1.35}.hero-stats dt{font-size:1.15rem}}
+
+html[dir=rtl] .hero-title,html[dir=rtl] .h1,html[dir=rtl] .h2,html[dir=rtl] .h3{line-height:1.25}
